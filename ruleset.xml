@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<ruleset name="AlexiosTsiaparas">
+	<description>My own PHPCS standard for code formatting</description>
+
+	<config name="tab_width" value="4"/>
+
+	<!-- Base PSR-12 rules -->
+	<rule ref="PSR12">
+		<exclude name="PSR12.Files.OpenTag.NotAlone"/>
+		<exclude name="PSR12.Files.FileHeader.SpacingAfterTagBlock"/>
+		<exclude name="PSR12.Files.FileHeader.SpacingAfterDeclareBlock"/>
+		<exclude name="PSR12.Files.FileHeader.IncorrectOrder"/>
+		<exclude name="PSR2.Classes.ClassDeclaration.OpenBraceNewLine"/>
+		<exclude name="Generic.WhiteSpace.DisallowTabIndent.TabsUsed"/>
+		<exclude name="Squiz.Functions.MultiLineFunctionDeclaration.BraceOnSameLine"/>
+		<exclude name="Squiz.Functions.MultiLineFunctionDeclaration.ContentAfterBrace"/>
+		<exclude name="Squiz.WhiteSpace.ScopeClosingBrace.ContentBefore"/>
+		<exclude name="Squiz.ControlStructures.ControlSignature.SpaceAfterKeyword"/>
+		<exclude name="Generic.ControlStructures.InlineControlStructure.NotAllowed"/>
+	</rule>
+
+	<rule ref="Generic.WhiteSpace.DisallowSpaceIndent"/>
+
+	<!-- Add your custom sniffs -->
+	<rule ref="AlexiosTsiaparas.Files.OpeningTag"/>
+	<rule ref="AlexiosTsiaparas.Files.HeaderSpacing"/>
+	<rule ref="AlexiosTsiaparas.Classes.InlineBrace"/>
+	<rule ref="AlexiosTsiaparas.WhiteSpace.SmartTabs"/>
+	<rule ref="AlexiosTsiaparas.Functions.SingleLineFunctionDeclaration"/>
+	<rule ref="AlexiosTsiaparas.WhiteSpace.ScopeClosingBrace"/>
+</ruleset>
